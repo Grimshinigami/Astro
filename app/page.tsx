@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Flame, Sparkles, HandHeart, Star } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { HomeHero } from "@/components/home/home-hero";
 import { SectionHeading } from "@/components/section-heading";
 import { Button } from "@/components/ui/button";
@@ -114,26 +114,22 @@ export default function HomePage() {
       <HomeHero />
 
       {/* Highlights */}
-      <section className="bg-secondary/20 py-8">
-        <div className="mx-auto max-w-8xl px-6">
-          <div className="mb-5 text-center">
-            <h2 className="font-serif text-lg text-primary md:text-2xl">
-              Start with what matters to you
-            </h2>
-
-            <div className="mt-3 flex items-center justify-center gap-4">
-              <div className="h-px w-20 bg-linear-to-r from-transparent to-primary/40" />
-              <span className="text-lg text-primary/70">✦</span>
-              <div className="h-px w-20 bg-linear-to-l from-transparent to-primary/40" />
+<section className="bg-background py-20">
+        <div className="mx-auto max-w-7xl px-6 md:px-8">
+          <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Find your starting point</p>
+              <h2 className="mt-3 font-serif text-3xl text-primary md:text-4xl">Start with what matters to you</h2>
             </div>
+            <p className="max-w-sm text-sm leading-6 text-muted-foreground">A simple way to find the kind of support, ceremony or guidance your family is looking for.</p>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7">
+          <div className="flex snap-x gap-4 overflow-x-auto pb-4 lg:grid lg:grid-cols-7 lg:overflow-visible">
             {poojaCategories.map((item) => (
               <Link
                 key={item.title}
                 href={item.link}
-                className="group overflow-hidden rounded-2xl border border-primary/15 bg-card p-3 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-primary/40 hover:shadow-xl"
+                className="group min-w-[190px] snap-start overflow-hidden rounded-[24px] border border-border bg-card p-2 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg lg:min-w-0"
               >
                 <div className="overflow-hidden rounded-xl">
                   <img
@@ -198,7 +194,7 @@ export default function HomePage() {
 
               <h2 className="mt-5 font-serif text-3xl font-semibold leading-tight text-white md:text-4xl">
                 Book your
-                <span className="block text-[#e7b241]">
+                <span className="block text-accent">
                   Sacred Rudrabhishek
                 </span>
               </h2>
@@ -241,15 +237,15 @@ export default function HomePage() {
             description="Explore rituals for milestones, wellbeing, devotion and new beginnings — each arranged with practical details and priest-led care."
           />
 
-          <div className="mt-16 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-14 grid gap-5 md:grid-cols-2 xl:grid-cols-12">
             {poojaServicesCategories.map((category) => (
               <Link
                 key={category.title}
                 href={category.href}
-                className="group overflow-hidden rounded-3xl border border-primary/10 bg-card shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-primary/20 hover:shadow-2xl"
+                className="group overflow-hidden rounded-[28px] border border-border bg-card shadow-sm transition-all duration-500 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl xl:col-span-4 first:xl:col-span-8 first:xl:row-span-2"
               >
                 {/* Image */}
-                <div className="relative h-64 overflow-hidden">
+                <div className="relative h-56 overflow-hidden first:xl:h-full">
                   <Image
                     src={category.image}
                     alt={category.title}
@@ -389,7 +385,7 @@ export default function HomePage() {
       </section>
 
       {/* Store categories strip */}
-      <section className="bg-secondary/50">
+      <section className="border-y border-border bg-secondary/30">
         <div className="mx-auto max-w-7xl px-6 py-16">
           <SectionHeading eyebrow="Store" title="Curated for Your Worship" />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
