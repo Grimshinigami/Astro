@@ -30,8 +30,7 @@ export function SiteHeader() {
               ease: "easeInOut",
             }}
           >
-            Worldwide online pooja and astro services — Zoom &amp; Google Meet
-            available
+            Bring the blessings home — live ceremonies, temple offerings and guidance worldwide
           </motion.p>
         </div>
       </div>
@@ -48,7 +47,7 @@ export function SiteHeader() {
                 {company.name}
               </span>
               <span className="text-[0.65rem] uppercase tracking-[0.25em] text-muted-foreground">
-                Vedic Astrology &amp; pooja
+                Pooja, Astrology &amp; Sacred Guidance
               </span>
             </span>
           </Link>

@@ -72,8 +72,8 @@ export default function poojaServicesPage() {
   return (
     <>
       <PageHero
-        title="pooja Services"
-        subtitle="Services offered by our priests, available worldwide online (Zoom, Google Meet) and in person."
+        title="Ceremonies for every chapter"
+        subtitle="From a home ceremony to a temple offering, find a priest-led experience that fits your family, schedule and tradition."
         crumbs={[{ label: "Home", href: "/" }, { label: "pooja Services" }]}
       />
 
@@ -85,8 +85,8 @@ export default function poojaServicesPage() {
   <div className="mx-auto max-w-7xl px-6">
     <SectionHeading
       eyebrow="Explore Categories"
-      title="Find the Right Spiritual Service"
-      description="Browse our carefully curated categories of poojas, temple rituals and astrology services performed by experienced Vedic priests."
+      title="Find a ritual with meaning"
+      description="Browse our ceremony collection by occasion, deity, festival or intention, then send us the details so we can help you prepare."
     />
 
     <div className="mt-16 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
@@ -138,8 +138,8 @@ export default function poojaServicesPage() {
       <section className="mx-auto max-w-7xl px-6 py-20">
         <SectionHeading
           eyebrow="And More"
-          title="Other Ceremonies We Perform"
-          description="We also offer a wide range of samskaras and observances for every stage of life."
+          title="More ways to mark a moment"
+          description="Ask us about additional samskaras and family observances; we will help shape the ceremony around your needs."
         />
         <ul className="mx-auto mt-12 grid max-w-4xl gap-3 sm:grid-cols-2">
           {otherPoojas.map((p) => (

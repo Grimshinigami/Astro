@@ -118,7 +118,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-8xl px-6">
           <div className="mb-5 text-center">
             <h2 className="font-serif text-lg text-primary md:text-2xl">
-              Find the Perfect Pooja for Your Needs
+              Start with what matters to you
             </h2>
 
             <div className="mt-3 flex items-center justify-center gap-4">
@@ -237,8 +237,8 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeading
             eyebrow="Explore Categories"
-            title="Find the Right Spiritual Service"
-            description="Browse our carefully curated categories of poojas, temple rituals and astrology services performed by experienced Vedic priests."
+            title="Choose a ceremony that feels personal"
+            description="Explore rituals for milestones, wellbeing, devotion and new beginnings — each arranged with practical details and priest-led care."
           />
 
           <div className="mt-16 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
@@ -309,9 +309,9 @@ export default function HomePage() {
           <div>
             <SectionHeading
               eyebrow="Astrology"
-              title="The Cosmos Shapes Your Journey"
+              title="Let your chart add perspective"
               align="left"
-              description="The course of our lives is woven from the moment of birth, the star we are born under, our sun sign and the alignment of the planets. Our readings help you understand these forces and navigate them with confidence."
+              description="A birth chart can offer a thoughtful lens on timing, relationships and personal direction. Our consultations turn ancient frameworks into clear, grounded conversations."
             />
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
               {grahaRemedies.map((g) => (
@@ -437,7 +437,7 @@ export default function HomePage() {
 
           <div className="relative z-10">
             <h2 className="text-balance font-serif text-3xl font-bold sm:text-4xl">
-              Begin Your Spiritual Journey Today
+              Make your next moment meaningful
             </h2>
 
             <p className="mx-auto mt-4 max-w-xl leading-relaxed text-white/90">

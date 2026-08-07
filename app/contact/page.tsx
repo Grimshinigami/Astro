@@ -28,7 +28,7 @@ export default function ContactPage() {
     <>
       <PageHero
         eyebrow="Contact"
-        title="We&apos;d Love to Hear From You"
+        title="Let&apos;s plan your ceremony"
         description={`Reach out to ${company.name} to plan a ceremony, book a consultation, or simply ask a question. Our team responds promptly.`}
       />
 
@@ -40,7 +40,7 @@ export default function ContactPage() {
                 align="left"
                 eyebrow="Get in Touch"
                 title="Contact Details"
-                description="Prefer to talk directly? Use any of the options below and we will get back to you as soon as possible."
+                description="Have a question about the ritual, timing or what to prepare? Reach out and we will guide you from the first conversation."
               />
               <ul className="mt-10 space-y-6">
                 {details.map((item) => {
