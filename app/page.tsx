@@ -11,44 +11,44 @@ import { useRouter } from "next/navigation";
 
 const poojaCategories = [
   {
-    title: "Health & Healing Rituals",
-    subtitle: "For wellness, recovery & vitality",
-    image: "images/health-heal.webp",
+    title: "Wellbeing & Renewal",
+    subtitle: "Prayerful support for a healthier rhythm",
+    image: "/images/health-heal.webp",
     link: "/health-healing",
   },
   {
-    title: "Wealth & Prosperity",
-    subtitle: "Attract abundance & success",
+    title: "Prosperity & New Beginnings",
+    subtitle: "Invite steadiness, opportunity and growth",
     image: "/images/wealth.png",
     link: "/wealth-prosperity",
   },
   {
-    title: "Career & Education",
-    subtitle: "Growth in studies & profession",
+    title: "Learning & Purpose",
+    subtitle: "Clarity for study, work and ambition",
     image: "/images/career.png",
     link: "/career-education-success",
   },
   {
-    title: "Marriage, Love & Relationships",
-    subtitle: "Harmony and stronger bonds",
+    title: "Love & Family Harmony",
+    subtitle: "Nurture trust, connection and togetherness",
     image: "/images/love.webp",
     link: "/love-marriage-relationships",
   },
   {
-    title: "Protection from Negativity",
-    subtitle: "Remove obstacles & evil influences",
+    title: "Protection & Peace",
+    subtitle: "A grounded ritual for courage and calm",
     image: "/images/protection.jpg",
     link: "/protection-from-negativity",
   },
   {
-    title: "Festivals & Special Occasions",
-    subtitle: "Sacred rituals for every celebration",
+    title: "Festivals & Milestones",
+    subtitle: "Mark the moments your family remembers",
     image: "/images/festival.webp",
     link: "/health-healing",
   },
   {
-    title: "Peace & Spiritual Growth",
-    subtitle: "Inner peace and divine blessings",
+    title: "Stillness & Devotion",
+    subtitle: "Create a little more room for prayer",
     image: "/images/peace.webp",
     link: "/health-healing",
   },
@@ -56,51 +56,51 @@ const poojaCategories = [
 
 const poojaServicesCategories = [
   {
-    title: "God & Goddess Poojas",
+    title: "Deity Ceremonies",
     description:
-      "Sacred rituals dedicated to Lord Shiva, Ganesha, Vishnu, Lakshmi, Durga, Hanuman, Saraswati, and other divine deities.",
+      "Offer focused prayers to Shiva, Ganesha, Lakshmi, Durga, Hanuman, Saraswati and the deities closest to your family.",
     image: "/images/categories/god&goddesspooja.jpg",
     href: "/pooja-services/god-goddess-poojas",
   },
   {
-    title: "Festival Poojas",
+    title: "Festival Worship",
     description:
-      "Celebrate Diwali, Navratri, Ganesh Chaturthi, Janmashtami, Holi, and other festivals with authentic Vedic rituals.",
+      "Keep Diwali, Navratri, Ganesh Chaturthi, Janmashtami and other festive days close through a guided Vedic observance.",
     image: "/images/categories/festivalpooja.jpg",
     href: "/pooja-services/festival-poojas",
   },
   {
-    title: "Special Occasion Poojas",
+    title: "Life Chapter Ceremonies",
     description:
-      "From weddings and housewarmings to naming ceremonies, birthdays, anniversaries, and other auspicious occasions.",
+      "Welcome a new home, name a child, celebrate a birthday or honour a marriage with rituals shaped around your occasion.",
     image: "/images/categories/occassionpooja.jpg",
     href: "/pooja-services/special-occasion-poojas",
   },
   {
-    title: "Rudrabhishek Pooja",
+    title: "Shiva Abhishekam",
     description:
-      "Experience the divine blessings of Lord Shiva through Rudrabhishek, Maha Mrityunjaya Jaap, and sacred Shiva rituals.",
+      "Join a reverent Rudrabhishek or Maha Mrityunjaya jaap for a moment of clarity, surrender and renewed strength.",
     image: "/images/categories/rudrabhishek.jpg",
     href: "/pooja-services/rudrabhishek-poojas",
   },
   {
-    title: "Special Sacred Poojas",
+    title: "Sacred Temple Traditions",
     description:
-      "Experience revered temple and deity-specific rituals including Baglamukhi, Kamakhya Devi, Mahakal, Jagannath, and Maa Vaishno Devi Poojas, performed with authentic Vedic traditions and devotion.",
+      "Request revered deity and temple rituals such as Baglamukhi, Kamakhya Devi, Mahakal, Jagannath and Maa Vaishno Devi worship.",
     image: "/images/categories/sacred-pooja.jpg",
     href: "/pooja-services/special-sacred-poojas",
   },
   {
-    title: "Temple Poojas",
+    title: "Temple Offerings",
     description:
-      "Book temple rituals, Abhishekam, Archana, Homam, and special Sevas performed by experienced temple priests.",
+      "Send your sankalp for an Abhishekam, Archana, Homam or special seva performed by experienced temple priests.",
     image: "/images/categories/temple.jpg",
     href: "/temple-poojas",
   },
   {
-    title: "Astrology Consultation",
+    title: "Vedic Astrology Guidance",
     description:
-      "Receive expert Vedic astrology guidance, horoscope analysis, gemstone recommendations, and spiritual remedies.",
+      "Explore your birth chart, timing and practical remedies through a calm, personal conversation with an experienced astrologer.",
     image: "/images/categories/astrology.jpg",
     href: "/astrology",
   },
