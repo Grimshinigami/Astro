@@ -77,17 +77,15 @@ const handleChange = (
   <div className="mx-auto max-w-7xl px-6 py-14">
 
     <span className="rounded-full bg-primary/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-primary">
-      Book Online Pooja
+      Plan your ceremony
     </span>
 
     <h1 className="mt-5 font-serif text-4xl text-primary md:text-5xl">
-      Reserve Your Sacred Ritual
+      Tell us what you would like to honour
     </h1>
 
     <p className="mt-5 max-w-3xl text-lg leading-8 text-muted-foreground">
-      Share your spiritual requirements and let our experienced Vedic priests
-      perform an authentic puja dedicated to your prayers and intentions.
-      Complete the booking form below to begin your spiritual journey.
+      Share a few details about the occasion, your preferred date and the kind of support you need. We will match your request with the right priest and guide you through the next steps.
     </p>
 
   </div>
@@ -103,11 +101,11 @@ const handleChange = (
       </span>
 
       <h2 className="mt-2 font-serif text-3xl text-primary">
-        Choose Your Pooja Category
+        What are you gathering for?
       </h2>
 
       <p className="mt-3 max-w-3xl text-muted-foreground">
-        Select the category that best matches your spiritual requirement.
+        Choose the closest fit; you can share more context with us in the following steps.
       </p>
 
     </div>
@@ -184,7 +182,7 @@ const handleChange = (
       </span>
 
       <h2 className="mt-2 font-serif text-3xl text-primary">
-        Devotee Information
+        Your details
       </h2>
 
       <p className="mt-3 max-w-3xl text-muted-foreground">
@@ -635,13 +633,11 @@ const handleChange = (
       </span>
 
       <h2 className="mt-3 font-serif text-4xl text-primary">
-        Request a Free Consultation
+        Not sure where to begin?
       </h2>
 
       <p className="mx-auto mt-4 max-w-3xl leading-8 text-muted-foreground">
-        Unsure which pooja is right for you? Our spiritual advisors will
-        understand your concerns and recommend the most suitable Vedic ritual
-        based on your requirements.
+        Tell us what is happening in your life and our team will suggest a fitting ceremony, explain what to expect and help you choose a comfortable time.
       </p>
     </div>
 

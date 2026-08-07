@@ -5,12 +5,12 @@ export type NavItem = {
 
 export const mainNav: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
+  { label: "Book a Pooja", href: "/booking" },
   { label: "Pooja Services", href: "/pooja-services" },
   { label: "Astrology", href: "/astrology" },
+  { label: "Our Story", href: "/about" },
   { label: "Foundation", href: "/foundation" },
   { label: "Store", href: "/store" },
-  { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" },
 ]
 

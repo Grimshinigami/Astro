@@ -24,7 +24,7 @@ export function PageHero({ title, subtitle, crumbs }: Props) {
         className="pointer-events-none absolute inset-0 opacity-20"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 20% 20%, oklch(0.78 0.13 82 / 0.5), transparent 45%), radial-gradient(circle at 80% 60%, oklch(0.55 0.12 300 / 0.4), transparent 40%)",
+            "radial-gradient(circle at 20% 20%, oklch(0.82 0.16 82 / 0.35), transparent 45%), radial-gradient(circle at 80% 60%, oklch(0.46 0.16 28 / 0.35), transparent 40%)",
         }}
         aria-hidden="true"
       />

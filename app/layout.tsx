@@ -19,16 +19,16 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: `${company.name} | Vedic Astrology & Puja Services`,
+    default: `${company.name} | Pooja, Astrology & Sacred Guidance`,
     template: `%s | ${company.name}`,
   },
-  description: `${company.name} offers authentic Vedic astrology, online and in-person puja services, kundali matching, planetary remedies, meditation classes and more, guided by experienced priests.`,
+  description: `${company.name} makes it simple to arrange meaningful Hindu ceremonies, live online poojas, Vedic astrology consultations and temple offerings with trusted priests.`, 
   generator: 'v0.app',
 };
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#241b52',
+  themeColor: '#8f2d24',
 };
 
 export default function RootLayout({

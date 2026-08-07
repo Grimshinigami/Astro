@@ -31,14 +31,12 @@ export default function AboutPage() {
         <div>
           <SectionHeading
             eyebrow={company.name}
-            title="Serving Tradition with Devotion"
+            title="Tradition, made easier to reach"
             align="left"
           />
           <div className="mt-6 space-y-4 leading-relaxed text-muted-foreground">
             <p>
-              Our priests (purohits and pandits) perform a wide range of sacred rituals — from daily
-              prayers and festival observances to the great rites of passage such as weddings,
-              housewarmings and funeral rites.
+              Our priests and pandits bring care, preparation and clarity to the rituals families return to across generations — from daily worship and festivals to weddings, housewarmings and rites of remembrance.
             </p>
             <p>
               We conduct deity worship and temple rituals, and we also visit homes to perform private

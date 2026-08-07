@@ -2,17 +2,17 @@ export const poojaServices = [
   {
     title: "Vivaha (Wedding)",
     description:
-      "One of life's most significant milestones, marking the sacred transition into married life with time-honoured Vedic rites.",
+      "Begin married life with a carefully prepared ceremony that honours your family traditions and the blessings of the Vedic wedding fire.",
   },
   {
     title: "Satyanarayana Pooja",
     description:
-      "Performed to clear obstacles and negative energy, inviting prosperity, harmony and lasting success into the home.",
+      "A devotional ceremony for a new chapter, offering prayers for peace at home, wise decisions and steady prosperity.",
   },
   {
     title: "Sudarshana Homa",
     description:
-      "A powerful fire ritual invoking divine protection, renewed strength and victory over adversity and ill health.",
+      "A focused homa for courage and protection, traditionally performed when the family is seeking renewed strength and clarity.",
   },
   {
     title: "Rudrabhishek Pooja",

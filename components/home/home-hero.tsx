@@ -9,23 +9,23 @@ import { Button } from "@/components/ui/button"
 const slides = [
   {
   image: "/images/slide1.png",
-  title: "Book Your Online Pooja Services Worldwide",
-  subtitle: "Connect with experienced Vedic priests for authentic online poojas, performed live from the comfort of your home, anywhere in the world.",
+  title: "Make space for prayer, wherever you are",
+  subtitle: "Arrange a live Hindu ceremony with trusted priests, clear guidance and the warmth of your own home at the centre of it all.",
 },
 {
   image: "/images/slide2.png",
-  title: "Book Your Online Pooja at Sacred Temples",
-  subtitle: "Offer prayers and participate in sacred temple rituals remotely with live streaming from renowned temples across India.",
+  title: "Be part of a temple ritual from anywhere",
+  subtitle: "Send your sankalp to a sacred temple and join the offering live, with updates shared back to your family.",
 },
 {
   image: "/images/slide3.png",
-  title: "Guidance for Astrology and Horoscope",
-  subtitle: "Receive personalized horoscope readings, astrological consultations, and effective remedies based on authentic Vedic astrology.",
+  title: "Read the signs with a calmer mind",
+  subtitle: "Explore your birth chart, relationship questions and practical graha remedies through thoughtful Vedic astrology consultations.",
 },
 {
   image: "/images/slide4.png",
-  title: "Blessed Sawan Month: Book Your Online Rudrabhishek Puja",
-  subtitle: "Experience authentic Vedic rituals performed by expert Pandits live from home. Seek peace, prosperity, and spiritual growth.",
+  title: "A quieter beginning through Rudrabhishek",
+  subtitle: "Join a Shiva abhishekam led by experienced priests and receive a simple, guided experience for your family.",
 },
 ]
 

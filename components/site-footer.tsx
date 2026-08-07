@@ -22,8 +22,7 @@ export function SiteFooter() {
               </span>
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-primary-foreground/70">
-              Authentic Vedic astrology and pooja services performed by experienced priests,
-              available to devotees around the world.
+              Thoughtfully arranged Hindu ceremonies, temple offerings and Vedic guidance for families near and far.
             </p>
             <div className="mt-6 flex items-center gap-3">
               {[
