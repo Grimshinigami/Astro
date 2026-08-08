@@ -25,7 +25,7 @@ export default function FoundationPage() {
       />
 
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-sm">
           <Image
             src="/images/foundation-meditation.png"
             alt="Meditation at sunrise"
@@ -55,7 +55,7 @@ export default function FoundationPage() {
             {foundationPrograms.map((p, i) => {
               const Icon = icons[i % icons.length]
               return (
-                <article key={p.title} className="flex flex-col rounded-xl border border-border bg-card p-8">
+                <article key={p.title} className="flex flex-col rounded-sm border border-border bg-card p-8">
                   <span className="flex size-12 items-center justify-center rounded-lg bg-primary text-accent">
                     <Icon className="size-6" aria-hidden="true" />
                   </span>

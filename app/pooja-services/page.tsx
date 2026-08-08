@@ -94,7 +94,7 @@ export default function poojaServicesPage() {
         <Link
           key={category.title}
           href={category.href}
-          className="group overflow-hidden rounded-3xl border border-primary/10 bg-card shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-primary/20 hover:shadow-2xl"
+          className="group overflow-hidden rounded-sm border border-primary/10 bg-card shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-primary/20 hover:shadow-2xl"
         >
           {/* Image */}
           <div className="relative h-64 overflow-hidden">
@@ -160,7 +160,7 @@ export default function poojaServicesPage() {
       <section className="bg-secondary/50">
         <div className="mx-auto max-w-3xl px-6 py-20">
           <SectionHeading eyebrow="Enquire Now" title="Request a Ceremony" />
-          <div className="mt-10 rounded-2xl border border-border bg-card p-6 sm:p-8">
+          <div className="mt-10 rounded-sm border border-border bg-card p-6 sm:p-8">
             <EnquiryForm />
           </div>
         </div>

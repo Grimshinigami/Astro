@@ -183,7 +183,7 @@ export default function LoveMarriageRelationship() {
             {marriagepoojas.map((pooja) => (
               <article
                 key={pooja.title}
-                className="group overflow-hidden rounded-3xl border border-primary/10 bg-card shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
+                className="group overflow-hidden rounded-sm border border-primary/10 bg-card shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
               >
                 <div className="overflow-hidden">
                   <img
@@ -203,16 +203,16 @@ export default function LoveMarriageRelationship() {
                   </p>
 
                   <div className="mt-6 flex flex-wrap gap-2">
-                    <span className="rounded-full bg-secondary px-3 py-1 text-sm text-primary">
+                    <span className="rounded-sm bg-secondary px-3 py-1 text-sm text-primary">
                       {pooja.deity}
                     </span>
 
-                    <span className="rounded-full bg-secondary px-3 py-1 text-sm text-primary">
+                    <span className="rounded-sm bg-secondary px-3 py-1 text-sm text-primary">
                       {pooja.duration}
                     </span>
                   </div>
 
-                  <button className="mt-8 w-full rounded-full bg-primary py-3 font-medium text-white transition hover:opacity-90">
+                  <button className="mt-8 w-full rounded-sm bg-primary py-3 font-medium text-white transition hover:opacity-90">
                     Book this pooja
                   </button>
                 </div>
@@ -274,9 +274,9 @@ export default function LoveMarriageRelationship() {
             {benefits.map(({ icon: Icon, title, description }) => (
               <div
                 key={title}
-                className="group rounded-3xl border border-primary/10 bg-card p-8 transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:shadow-xl"
+                className="group rounded-sm border border-primary/10 bg-card p-8 transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:shadow-xl"
               >
-                <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 text-primary transition group-hover:bg-primary group-hover:text-white">
+                <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-sm bg-primary/10 text-primary transition group-hover:bg-primary group-hover:text-white">
                   <Icon className="h-8 w-8" />
                 </div>
 
@@ -307,9 +307,9 @@ export default function LoveMarriageRelationship() {
             {suitableFor.map((item) => (
               <div
                 key={item}
-                className="flex items-center gap-4 rounded-2xl border border-primary/10 bg-card p-5"
+                className="flex items-center gap-4 rounded-sm border border-primary/10 bg-card p-5"
               >
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-white">
+                <div className="flex h-10 w-10 items-center justify-center rounded-sm bg-primary text-white">
                   ✓
                 </div>
 
@@ -344,8 +344,8 @@ export default function LoveMarriageRelationship() {
             <div className="grid gap-10 lg:grid-cols-5">
               {steps.map(({ icon: Icon, number, title, text }) => (
                 <div key={number} className="relative text-center">
-                  <div className="relative mx-auto flex h-28 w-28 items-center justify-center rounded-full border border-primary/20 bg-card shadow-lg">
-                    <div className="absolute -left-2 -top-2 flex h-10 w-10 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">
+                  <div className="relative mx-auto flex h-28 w-28 items-center justify-center rounded-sm border border-primary/20 bg-card shadow-lg">
+                    <div className="absolute -left-2 -top-2 flex h-10 w-10 items-center justify-center rounded-sm bg-primary text-sm font-bold text-white">
                       {number}
                     </div>
 

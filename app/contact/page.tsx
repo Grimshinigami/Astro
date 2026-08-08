@@ -47,7 +47,7 @@ export default function ContactPage() {
                   const Icon = item.icon
                   const content = (
                     <div className="flex items-start gap-4">
-                      <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent/20 text-primary">
+                      <span className="flex size-11 shrink-0 items-center justify-center rounded-sm bg-accent/20 text-primary">
                         <Icon className="size-5" aria-hidden="true" />
                       </span>
                       <div>
@@ -73,7 +73,7 @@ export default function ContactPage() {
               </ul>
             </div>
 
-            <div className="rounded-xl border border-border bg-card p-6 shadow-sm md:p-8">
+            <div className="rounded-sm border border-border bg-card p-6 shadow-sm md:p-8">
               <h2 className="font-serif text-2xl font-semibold text-foreground">Send a Message</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Fill in the form and a member of our team will be in touch shortly.

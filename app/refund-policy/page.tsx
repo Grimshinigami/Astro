@@ -90,7 +90,7 @@ function RefundAndCancellation() {
     {sections.map(({ icon: Icon, title, content }) => (
       <div
         key={title}
-        className="rounded-3xl border border-border bg-card p-8 shadow-sm"
+        className="rounded-sm border border-border bg-card p-8 shadow-sm"
       >
         <div className="flex items-center gap-4">
           <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
@@ -117,7 +117,7 @@ function RefundAndCancellation() {
 
   </div>
 </section>
-<div className="rounded-3xl mb-10 bg-primary p-10 mx-20 text-center text-primary-foreground">
+<div className="rounded-sm mb-10 bg-primary p-10 mx-20 text-center text-primary-foreground">
 
   <Mail className="mx-auto h-10 w-10" />
 

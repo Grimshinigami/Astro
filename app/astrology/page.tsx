@@ -70,7 +70,7 @@ export default function AstrologyPage() {
           <SectionHeading eyebrow="Consultations" title="How We Can Help" />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {services.map(({ icon: Icon, title, text }) => (
-              <article key={title} className="rounded-xl border border-border bg-card p-8">
+              <article key={title} className="rounded-sm border border-border bg-card p-8">
                 <span className="flex size-12 items-center justify-center rounded-lg bg-primary text-accent">
                   <Icon className="size-6" aria-hidden="true" />
                 </span>
@@ -93,7 +93,7 @@ export default function AstrologyPage() {
           {grahaRemedies.map((g) => (
             <div
               key={g.planet}
-              className="flex items-start gap-4 rounded-xl border border-border bg-card p-5"
+              className="flex items-start gap-4 rounded-sm border border-border bg-card p-5"
             >
               <span className="mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-full bg-accent/15 font-serif text-lg font-bold text-accent">
                 {g.planet.charAt(0)}
@@ -111,7 +111,7 @@ export default function AstrologyPage() {
       <section className="bg-secondary/50">
         <div className="mx-auto max-w-3xl px-6 py-20">
           <SectionHeading eyebrow="Enquire Now" title="Request Your Reading" />
-          <div className="mt-10 rounded-2xl border border-border bg-card p-6 sm:p-8">
+          <div className="mt-10 rounded-sm border border-border bg-card p-6 sm:p-8">
             <EnquiryForm />
           </div>
         </div>

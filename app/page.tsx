@@ -129,9 +129,9 @@ export default function HomePage() {
               <Link
                 key={item.title}
                 href={item.link}
-                className="group min-w-[190px] snap-start overflow-hidden rounded-[24px] border border-border bg-card p-2 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg lg:min-w-0"
+                className="group min-w-[190px] snap-start overflow-hidden rounded-sm border border-border bg-card p-2 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg lg:min-w-0"
               >
-                <div className="overflow-hidden rounded-xl">
+                <div className="overflow-hidden rounded-sm">
                   <img
                     src={item.image}
                     alt={item.title}
@@ -181,7 +181,7 @@ export default function HomePage() {
 
           <div className="relative flex min-h-80 items-center px-8 py-10 md:px-14">
             <div className="max-w-xl">
-              <span className="inline-flex items-center gap-2 rounded-full bg-background px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
+              <span className="inline-flex items-center gap-2 rounded-sm bg-background px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
                 <Image
                   src="/images/om.png"
                   alt="Om"
@@ -208,14 +208,14 @@ export default function HomePage() {
               <div className="mt-7 flex flex-wrap gap-3">
                 <button
                   onClick={() => router.push("/booking")}
-                  className="rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-foreground transition hover:opacity-90"
+                  className="rounded-sm bg-accent px-5 py-2.5 text-sm font-medium text-foreground transition hover:opacity-90"
                 >
                   Book your Rudrabhishek
                 </button>
 
                 <button
                   onClick={() => router.push("/pooja-services")}
-                  className="rounded-full border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-medium text-white backdrop-blur hover:bg-white/20"
+                  className="rounded-sm border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-medium text-white backdrop-blur hover:bg-white/20"
                 >
                   View Services
                 </button>
@@ -242,7 +242,7 @@ export default function HomePage() {
               <Link
                 key={category.title}
                 href={category.href}
-                className="group overflow-hidden rounded-[28px] border border-border bg-card shadow-sm transition-all duration-500 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl xl:col-span-4 first:xl:col-span-8 first:xl:row-span-2"
+                className="group overflow-hidden rounded-sm border border-border bg-card shadow-sm transition-all duration-500 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl xl:col-span-4 first:xl:col-span-8 first:xl:row-span-2"
               >
                 {/* Image */}
                 <div className="relative h-56 overflow-hidden first:xl:h-full">
@@ -334,7 +334,7 @@ export default function HomePage() {
 
       {/* Foundation + Exports split */}
       <section className="mx-auto grid max-w-7xl gap-8 px-6 py-20 lg:grid-cols-2">
-        <div className="relative overflow-hidden rounded-2xl bg-primary text-primary-foreground">
+        <div className="relative overflow-hidden rounded-sm bg-primary text-primary-foreground">
           <Image
             src="/images/foundation-meditation.png"
             alt="Meditation at sunrise"
@@ -358,7 +358,7 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="relative overflow-hidden rounded-2xl border border-border bg-card">
+        <div className="relative overflow-hidden rounded-sm border border-border bg-card">
           <Image
             src="/images/exports-pooja-items.png"
             alt="Brass pooja items"
@@ -393,7 +393,7 @@ export default function HomePage() {
               <Link
                 key={c.title}
                 href="/store"
-                className="group overflow-hidden rounded-xl border border-border bg-card transition-shadow hover:shadow-lg"
+                className="group overflow-hidden rounded-sm border border-border bg-card transition-shadow hover:shadow-lg"
               >
                 <div className="relative h-44 w-full overflow-hidden">
                   <Image

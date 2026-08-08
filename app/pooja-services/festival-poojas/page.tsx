@@ -200,7 +200,7 @@ export default function FestivalPooja() {
           {FestivalPoojas.map((pooja) => (
             <article
               key={pooja.title}
-              className="group overflow-hidden rounded-[32px] border border-primary/10 bg-white shadow-md transition-all duration-500 hover:-translate-y-3 hover:border-primary/20 hover:shadow-2xl"
+              className="group overflow-hidden rounded-sm border border-primary/10 bg-white shadow-md transition-all duration-500 hover:-translate-y-3 hover:border-primary/20 hover:shadow-2xl"
             >
               <div className="relative overflow-hidden">
                 <Image
@@ -221,23 +221,23 @@ export default function FestivalPooja() {
               </div>
 
               <div className="p-7">
-                <div className="mb-6 h-1 w-16 rounded-full bg-accent" />
+                <div className="mb-6 h-1 w-16 rounded-sm bg-accent" />
 
                 <p className="leading-7 text-muted-foreground">
                   {pooja.description}
                 </p>
 
                 <div className="mt-6 flex flex-wrap gap-3">
-                  <span className="rounded-full bg-primary/10 px-4 py-2 text-sm font-medium text-primary">
+                  <span className="rounded-sm bg-primary/10 px-4 py-2 text-sm font-medium text-primary">
                     🕉️ Divine Blessings
                   </span>
 
-                  <span className="rounded-full bg-secondary px-4 py-2 text-sm font-medium text-primary">
+                  <span className="rounded-sm bg-secondary px-4 py-2 text-sm font-medium text-primary">
                     📿 Vedic Ritual
                   </span>
                 </div>
 
-                <Button className="mt-8 h-12 w-full rounded-full bg-primary text-white transition-all duration-300 hover:bg-primary/90 hover:shadow-lg">
+                <Button className="mt-8 h-12 w-full rounded-sm bg-primary text-white transition-all duration-300 hover:bg-primary/90 hover:shadow-lg">
                   Book This Pooja
                 </Button>
               </div>

@@ -103,7 +103,7 @@ function PrivacyPolicy() {
 
         <div
           key={title}
-          className="rounded-3xl border border-border bg-card p-8 shadow-sm"
+          className="rounded-sm border border-border bg-card p-8 shadow-sm"
         >
 
           <div className="flex items-center gap-4">
@@ -139,7 +139,7 @@ function PrivacyPolicy() {
 
       {/* Contact */}
 
-      <div className="rounded-3xl bg-primary p-10 text-center text-primary-foreground">
+      <div className="rounded-sm bg-primary p-10 text-center text-primary-foreground">
 
         <h2 className="font-serif text-3xl">
           Questions About Your Privacy?

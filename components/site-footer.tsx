@@ -14,7 +14,7 @@ export function SiteFooter() {
           {/* Brand */}
           <div>
             <Link href="/" className="flex items-center gap-3">
-              <span className="flex size-10 items-center justify-center rounded-full bg-accent text-accent-foreground">
+              <span className="flex size-10 items-center justify-center rounded-sm bg-accent text-accent-foreground">
                 <Sun className="size-5" aria-hidden="true" />
               </span>
               <span className="font-serif text-2xl font-bold text-primary-foreground">
@@ -35,7 +35,7 @@ export function SiteFooter() {
                   key={label}
                   href="#"
                   aria-label={label}
-                  className="flex size-9 items-center justify-center rounded-full bg-primary-foreground/10 text-primary-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+                  className="flex size-9 items-center justify-center rounded-sm bg-primary-foreground/10 text-primary-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
                 >
                   <Icon className="size-4" />
                 </a>
