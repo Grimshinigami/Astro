@@ -14,82 +14,37 @@ export function SiteHeader() {
   const pathname = usePathname()
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-primary/10 bg-background/95 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-7xl items-center gap-6 px-5 py-3 md:px-8">
+    <header className="sticky top-0 z-50 w-full border-b-2 border-primary bg-background">
+      <div className="border-b border-primary/20 bg-primary px-4 py-2 text-center text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-primary-foreground sm:text-xs">
+        Live ceremonies, temple offerings and Vedic guidance — wherever you are
+      </div>
+      <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-4 sm:px-6 lg:px-8">
         <Link href="/" className="group flex min-w-0 items-center gap-3">
-          <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-primary text-accent shadow-sm transition-transform group-hover:-rotate-6">
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-sm border border-primary/30 bg-secondary text-primary transition-transform group-hover:-rotate-6">
             <Sun className="size-5" aria-hidden="true" />
           </span>
           <span className="min-w-0 leading-none">
-            <span className="block truncate font-serif text-xl font-bold tracking-wide text-primary md:text-2xl">
-              {company.name}
-            </span>
-            <span className="mt-1 hidden text-[0.58rem] uppercase tracking-[0.22em] text-muted-foreground sm:block">
-              Pooja, Astrology &amp; Sacred Guidance
-            </span>
+            <span className="block truncate font-serif text-xl font-bold tracking-wide text-primary sm:text-2xl">{company.name}</span>
+            <span className="mt-1 hidden text-[0.58rem] uppercase tracking-[0.2em] text-muted-foreground sm:block">Pooja, Astrology &amp; Sacred Guidance</span>
           </span>
         </Link>
 
-        <nav className="ml-auto hidden items-center gap-1 lg:flex" aria-label="Main navigation">
+        <nav className="ml-auto hidden items-center gap-0.5 lg:flex" aria-label="Main navigation">
           {mainNav.map((item) => {
             const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href)
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={cn(
-                  "rounded-full px-3 py-2 text-sm font-medium transition-colors",
-                  active ? "bg-secondary text-primary" : "text-muted-foreground hover:bg-secondary/70 hover:text-primary",
-                )}
-              >
-                {item.label}
-              </Link>
-            )
+            return <Link key={item.href} href={item.href} className={cn("border-l border-primary/10 px-3 py-2 text-xs font-semibold uppercase tracking-[0.08em] transition-colors", active ? "bg-secondary text-primary" : "text-muted-foreground hover:bg-secondary/60 hover:text-primary")}>{item.label}</Link>
           })}
         </nav>
 
-        <div className="ml-auto flex items-center gap-2 lg:ml-2">
-          <Link href="tel:+919876543210" className="hidden items-center gap-2 rounded-full border border-border px-3 py-2 text-sm text-muted-foreground transition-colors hover:border-primary/30 hover:text-primary xl:flex">
-            <Phone className="size-3.5" aria-hidden="true" />
-            Talk to us
-          </Link>
-          <Button size="sm" className="hidden rounded-full bg-primary text-primary-foreground hover:bg-primary/90 sm:inline-flex">
-            <Link href="/booking">Book a pooja</Link>
-          </Button>
-          <button
-            type="button"
-            onClick={() => setOpen((value) => !value)}
-            className="inline-flex size-10 items-center justify-center rounded-full border border-border text-primary lg:hidden"
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
-          >
-            {open ? <X className="size-5" /> : <Menu className="size-5" />}
-          </button>
+        <div className="ml-auto flex items-center gap-2 lg:ml-3">
+          <Link href="tel:+919876543210" className="hidden items-center gap-2 border border-primary/25 px-3 py-2 text-sm text-primary transition-colors hover:bg-secondary xl:flex"><Phone className="size-3.5" aria-hidden="true" />Talk to us</Link>
+          <Button size="sm" className="hidden rounded-sm bg-primary text-primary-foreground hover:bg-primary/90 sm:inline-flex"><Link href="/booking">Book a pooja</Link></Button>
+          <button type="button" onClick={() => setOpen((value) => !value)} className="inline-flex size-10 items-center justify-center rounded-sm border border-primary/30 text-primary lg:hidden" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open}>{open ? <X className="size-5" /> : <Menu className="size-5" />}</button>
         </div>
       </div>
-
-      {open && (
-        <nav className="border-t border-border bg-background px-5 py-4 lg:hidden" aria-label="Mobile navigation">
-          <div className="flex flex-col gap-1">
-            {mainNav.map((item) => {
-              const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href)
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => setOpen(false)}
-                  className={cn(
-                    "rounded-xl px-4 py-3 text-base font-medium transition-colors",
-                    active ? "bg-secondary text-primary" : "text-muted-foreground hover:bg-secondary/60 hover:text-primary",
-                  )}
-                >
-                  {item.label}
-                </Link>
-              )
-            })}
-          </div>
-        </nav>
-      )}
+      {open && <nav className="border-t-2 border-primary bg-background px-4 py-3 lg:hidden" aria-label="Mobile navigation"><div className="flex flex-col gap-1">{mainNav.map((item) => { const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href); return <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className={cn("border border-primary/15 px-4 py-3 text-sm font-semibold uppercase tracking-[0.08em]", active ? "bg-secondary text-primary" : "text-muted-foreground hover:bg-secondary/50 hover:text-primary")}>{item.label}</Link> })}</div></nav>}
     </header>
   )
 }
+
+// Earthy editorial navigation keeps the reference's boxy, established feel while preserving the site's content and routes.

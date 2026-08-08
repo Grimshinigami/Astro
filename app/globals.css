@@ -50,25 +50,25 @@
 :root {
   color-scheme: light;
 
-  /* Sacred ivory, vermilion, maroon and turmeric */
-  --background: oklch(0.985 0.012 92);
-  --foreground: oklch(0.25 0.035 28);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.25 0.035 28);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.25 0.035 28);
-  --primary: oklch(0.46 0.16 28);
-  --primary-foreground: oklch(0.99 0.01 92);
-  --secondary: oklch(0.95 0.025 82);
-  --secondary-foreground: oklch(0.34 0.05 28);
-  --muted: oklch(0.96 0.012 90);
-  --muted-foreground: oklch(0.51 0.025 35);
-  --accent: oklch(0.79 0.16 82);
-  --accent-foreground: oklch(0.25 0.035 28);
-  --destructive: oklch(0.55 0.22 28);
-  --border: oklch(0.88 0.02 78);
-  --input: oklch(0.88 0.02 78);
-  --ring: oklch(0.65 0.16 35);
+  /* Earthy parchment, oxblood, olive and antique brass */
+  --background: oklch(0.93 0.025 84);
+  --foreground: oklch(0.23 0.035 43);
+  --card: oklch(0.965 0.018 82);
+  --card-foreground: oklch(0.23 0.035 43);
+  --popover: oklch(0.965 0.018 82);
+  --popover-foreground: oklch(0.23 0.035 43);
+  --primary: oklch(0.32 0.075 30);
+  --primary-foreground: oklch(0.94 0.025 84);
+  --secondary: oklch(0.86 0.035 78);
+  --secondary-foreground: oklch(0.28 0.045 38);
+  --muted: oklch(0.89 0.025 82);
+  --muted-foreground: oklch(0.48 0.03 48);
+  --accent: oklch(0.64 0.095 76);
+  --accent-foreground: oklch(0.2 0.04 35);
+  --destructive: oklch(0.52 0.16 28);
+  --border: oklch(0.76 0.035 72);
+  --input: oklch(0.76 0.035 72);
+  --ring: oklch(0.48 0.09 42);
   --chart-1: oklch(0.46 0.16 28);
   --chart-2: oklch(0.79 0.16 82);
   --chart-3: oklch(0.35 0.12 28);
@@ -90,7 +90,12 @@
   * {
     @apply border-border outline-ring/50;
   }
+  html {
+    @apply bg-background;
+  }
   body {
     @apply bg-background text-foreground;
+    background-image: linear-gradient(oklch(0.3 0.03 45 / 0.025) 1px, transparent 1px), linear-gradient(90deg, oklch(0.3 0.03 45 / 0.02) 1px, transparent 1px);
+    background-size: 28px 28px;
   }
 }
