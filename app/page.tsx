@@ -114,7 +114,7 @@ export default function HomePage() {
       <HomeHero />
 
       {/* Highlights */}
-<section className="bg-background py-20">
+<section className="border-b border-primary/15 bg-background py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-6 md:px-8">
           <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div>
@@ -154,8 +154,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="mx-auto mt-16 mb-5 max-w-7xl px-6">
-        <div className="relative overflow-hidden rounded-[28px]">
+      <section className="mx-auto mt-10 mb-5 max-w-7xl px-4 sm:mt-16 sm:px-6">
+        <div className="relative overflow-hidden border-2 border-primary/20">
           {/* Video */}
           <video
             autoPlay
@@ -226,7 +226,7 @@ export default function HomePage() {
       </section>
 
       {/* pooja services */}
-      <section className="relative overflow-hidden py-24">
+      <section className="relative overflow-hidden border-b border-primary/15 py-16 sm:py-24">
         {/* Background Decoration */}
         <div className="absolute inset-0 -z-10 bg-linear-to-b from-secondary/30 via-background to-background" />
 
@@ -282,7 +282,7 @@ export default function HomePage() {
       </section>
 
       {/* Astrology */}
-      <section className="bg-secondary">
+      <section className="border-y-2 border-primary/15 bg-secondary">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2">
           <div className="relative aspect-square w-full max-w-xl">
             <motion.div
@@ -423,13 +423,13 @@ export default function HomePage() {
       {/* CTA */}
       <section className="mx-auto max-w-7xl px-6 py-20">
         <div
-          className="relative overflow-hidden rounded-2xl bg-cover bg-center bg-no-repeat px-8 py-14 text-center text-white"
+          className="relative overflow-hidden border-2 border-accent/40 bg-cover bg-center bg-no-repeat px-5 py-12 text-center text-white sm:px-8 sm:py-14"
           style={{
             backgroundImage: "url('/images/home-cta-banner.jpg')",
           }}
         >
           {/* Optional dark overlay */}
-          <div className="absolute inset-0 bg-black/40"></div>
+          <div className="absolute inset-0 bg-primary/65"></div>
 
           <div className="relative z-10">
             <h2 className="text-balance font-serif text-3xl font-bold sm:text-4xl">
