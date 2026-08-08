@@ -30,7 +30,7 @@ export function SectionHeading({ eyebrow, title, description, align = "center", 
       )}
       <div
         className={cn(
-          "mt-5 h-0.5 w-16 rounded-full bg-primary",
+          "mt-5 h-0.5 w-16 rounded-none bg-primary",
           align === "center" && "mx-auto",
         )}
       />

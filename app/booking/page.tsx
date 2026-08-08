@@ -76,7 +76,7 @@ const handleChange = (
         <section className="border-b border-border bg-card">
   <div className="mx-auto max-w-7xl px-6 py-14">
 
-    <span className="rounded-full bg-primary/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-primary">
+    <span className="rounded-sm bg-primary/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-primary">
       Plan your ceremony
     </span>
 
@@ -121,7 +121,7 @@ const handleChange = (
           <button
             key={item.title}
             onClick={() => setSelectedPuja(item.title)}
-            className={`group overflow-hidden rounded-3xl border bg-card transition-all duration-300 hover:-translate-y-2 hover:shadow-xl ${
+            className={`group overflow-hidden rounded-sm border bg-card transition-all duration-300 hover:-translate-y-2 hover:shadow-xl ${
               active
                 ? "border-primary ring-2 ring-primary/20"
                 : "border-border"
@@ -163,7 +163,7 @@ const handleChange = (
           rows={4}
           value={otherPuja}
           onChange={(e) => setOtherPuja(e.target.value)}
-          className="w-full rounded-2xl border border-border bg-background p-4 outline-none transition focus:border-primary"
+          className="w-full rounded-sm border border-border bg-background p-4 outline-none transition focus:border-primary"
           placeholder="Describe your desired pooja..."
         />
 
@@ -191,7 +191,7 @@ const handleChange = (
       </p>
     </div>
 
-    <div className="rounded-3xl border border-border bg-card p-8 shadow-sm">
+    <div className="rounded-sm border border-border bg-card p-8 shadow-sm">
 
       <div className="grid gap-6 md:grid-cols-2">
 
@@ -206,7 +206,7 @@ const handleChange = (
             value={formData.fullName}
             onChange={handleChange}
             placeholder="Enter your full name"
-            className="w-full rounded-xl border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
           />
         </div>
 
@@ -221,7 +221,7 @@ const handleChange = (
             value={formData.email}
             onChange={handleChange}
             placeholder="you@example.com"
-            className="w-full rounded-xl border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
           />
         </div>
 
@@ -236,7 +236,7 @@ const handleChange = (
             value={formData.phone}
             onChange={handleChange}
             placeholder="+1 234 567 890"
-            className="w-full rounded-xl border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
           />
         </div>
 
@@ -251,7 +251,7 @@ const handleChange = (
             value={formData.country}
             onChange={handleChange}
             placeholder="Country"
-            className="w-full rounded-xl border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
           />
         </div>
 
@@ -266,7 +266,7 @@ const handleChange = (
             value={formData.city}
             onChange={handleChange}
             placeholder="City"
-            className="w-full rounded-xl border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
           />
         </div>
 
@@ -279,7 +279,7 @@ const handleChange = (
             name="language"
             value={formData.language}
             onChange={handleChange}
-            className="w-full rounded-xl border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3 outline-none transition focus:border-primary"
           >
             <option value="">Select Language</option>
             <option>English</option>
@@ -316,7 +316,7 @@ const handleChange = (
       </p>
     </div>
 
-    <div className="rounded-3xl border border-border bg-card p-8 shadow-sm">
+    <div className="rounded-sm border border-border bg-card p-8 shadow-sm">
 
       <div className="grid gap-6 md:grid-cols-2">
 
@@ -332,7 +332,7 @@ const handleChange = (
             name="preferredDate"
             value={formData.preferredDate}
             onChange={handleChange}
-            className="w-full rounded-xl border border-border bg-background px-4 py-3"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3"
           />
         </div>
 
@@ -348,7 +348,7 @@ const handleChange = (
             name="preferredTime"
             value={formData.preferredTime}
             onChange={handleChange}
-            className="w-full rounded-xl border border-border bg-background px-4 py-3"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3"
           />
         </div>
 
@@ -365,7 +365,7 @@ const handleChange = (
             value={formData.sankalpName}
             onChange={handleChange}
             placeholder="Name to be used during the ritual"
-            className="w-full rounded-xl border border-border bg-background px-4 py-3"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3"
           />
         </div>
 
@@ -382,7 +382,7 @@ const handleChange = (
             value={formData.gotra}
             onChange={handleChange}
             placeholder="Enter Gotra (if known)"
-            className="w-full rounded-xl border border-border bg-background px-4 py-3"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3"
           />
         </div>
 
@@ -399,7 +399,7 @@ const handleChange = (
             value={formData.nakshatra}
             onChange={handleChange}
             placeholder="Birth Star"
-            className="w-full rounded-xl border border-border bg-background px-4 py-3"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3"
           />
         </div>
 
@@ -417,7 +417,7 @@ const handleChange = (
             value={formData.participants}
             onChange={handleChange}
             placeholder="1"
-            className="w-full rounded-xl border border-border bg-background px-4 py-3"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3"
           />
         </div>
 
@@ -433,7 +433,7 @@ const handleChange = (
             name="purpose"
             value={formData.purpose}
             onChange={handleChange}
-            className="w-full rounded-xl border border-border bg-background px-4 py-3"
+            className="w-full rounded-sm border border-border bg-background px-4 py-3"
           >
             <option value="">Select Purpose</option>
             <option>Health & Healing</option>
@@ -469,7 +469,7 @@ const handleChange = (
               })
             }
             placeholder="Please share any special prayer intentions or additional information for the priest..."
-            className="w-full rounded-2xl border border-border bg-background p-4"
+            className="w-full rounded-sm border border-border bg-background p-4"
           />
 
         </div>
@@ -504,7 +504,7 @@ const handleChange = (
     <div className="grid gap-8 lg:grid-cols-3">
 
       {/* Left Card */}
-      <div className="lg:col-span-2 rounded-3xl border border-border bg-card p-8 shadow-sm">
+      <div className="lg:col-span-2 rounded-sm border border-border bg-card p-8 shadow-sm">
 
         <h3 className="font-serif text-2xl text-primary">
           Booking Summary
@@ -559,7 +559,7 @@ const handleChange = (
       {/* Right Card */}
       <div className="lg:sticky lg:top-24 h-fit">
 
-        <div className="rounded-3xl border border-primary/20 bg-primary p-8 text-primary-foreground shadow-xl">
+        <div className="rounded-sm border border-primary/20 bg-primary p-8 text-primary-foreground shadow-xl">
 
           <h3 className="font-serif text-3xl">
             Confirm Your Booking
@@ -570,7 +570,7 @@ const handleChange = (
             personalized pooja, a confirmation deposit is required.
           </p>
 
-          <div className="my-8 rounded-2xl bg-white/10 p-6">
+          <div className="my-8 rounded-sm bg-white/10 p-6">
 
             <p className="text-sm opacity-80">
               Confirmation Deposit
@@ -606,7 +606,7 @@ const handleChange = (
 
           </div>
 
-          <button className="mt-8 w-full rounded-full bg-white py-4 font-semibold text-primary transition hover:scale-[1.02]">
+          <button className="mt-8 w-full rounded-sm bg-white py-4 font-semibold text-primary transition hover:scale-[1.02]">
             Confirm Booking & Pay $50
           </button>
 
@@ -645,7 +645,7 @@ const handleChange = (
 
       {/* Left Side */}
 
-      <div className="rounded-3xl border border-border bg-card p-10 shadow-sm">
+      <div className="rounded-sm border border-border bg-card p-10 shadow-sm">
 
         <h3 className="font-serif text-2xl text-primary">
           Why Book a Consultation?
@@ -698,7 +698,7 @@ const handleChange = (
 
       {/* Right Side */}
 
-      <div className="rounded-3xl border border-border bg-card p-10 shadow-sm">
+      <div className="rounded-sm border border-border bg-card p-10 shadow-sm">
 
         <h3 className="font-serif text-2xl text-primary">
           Consultation Request
@@ -709,33 +709,33 @@ const handleChange = (
           <input
             type="text"
             placeholder="Full Name"
-            className="rounded-xl border border-border bg-background px-4 py-3"
+            className="rounded-sm border border-border bg-background px-4 py-3"
           />
 
           <input
             type="email"
             placeholder="Email Address"
-            className="rounded-xl border border-border bg-background px-4 py-3"
+            className="rounded-sm border border-border bg-background px-4 py-3"
           />
 
           <input
             type="tel"
             placeholder="Phone Number"
-            className="rounded-xl border border-border bg-background px-4 py-3"
+            className="rounded-sm border border-border bg-background px-4 py-3"
           />
 
           <input
             type="datetime-local"
-            className="rounded-xl border border-border bg-background px-4 py-3"
+            className="rounded-sm border border-border bg-background px-4 py-3"
           />
 
           <textarea
             rows={4}
             placeholder="Briefly describe your concern..."
-            className="rounded-2xl border border-border bg-background p-4"
+            className="rounded-sm border border-border bg-background p-4"
           />
 
-          <button className="rounded-full bg-primary py-4 font-semibold text-primary-foreground transition hover:opacity-90">
+          <button className="rounded-sm bg-primary py-4 font-semibold text-primary-foreground transition hover:opacity-90">
             Request Callback
           </button>
 
@@ -758,7 +758,7 @@ const handleChange = (
   value: string;
 }) {
   return (
-    <div className="rounded-2xl border border-border bg-secondary/30 p-5">
+    <div className="rounded-sm border border-border bg-secondary/30 p-5">
       <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
         {label}
       </p>

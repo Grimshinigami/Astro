@@ -20,7 +20,7 @@ export default function AboutPage() {
       />
 
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-sm">
           <Image
             src="/images/about-priest.png"
             alt="A priest performing a Vedic ritual"
@@ -78,7 +78,7 @@ export default function AboutPage() {
                 text: "A welcoming, volunteer-run family of seekers, united in worship, learning and the celebration of our shared cultural heritage.",
               },
             ].map(({ icon: Icon, title, text }) => (
-              <div key={title} className="rounded-xl border border-border bg-card p-8 text-center">
+              <div key={title} className="rounded-sm border border-border bg-card p-8 text-center">
                 <span className="mx-auto flex size-14 items-center justify-center rounded-full bg-primary text-accent">
                   <Icon className="size-7" aria-hidden="true" />
                 </span>

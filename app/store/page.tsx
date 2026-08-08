@@ -30,7 +30,7 @@ export default function StorePage() {
             { icon: Truck, title: "Order in Advance", text: "Please order at least 2 months ahead." },
           ].map(({ icon: Icon, title, text }) => (
             <div key={title} className="flex items-center gap-4">
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-secondary text-primary">
+              <span className="flex size-12 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
                 <Icon className="size-6" aria-hidden="true" />
               </span>
               <div>
@@ -49,7 +49,7 @@ export default function StorePage() {
           {storeCategories.map((c) => (
             <article
               key={c.title}
-              className="group grid overflow-hidden rounded-2xl border border-border bg-card sm:grid-cols-2"
+              className="group grid overflow-hidden rounded-sm border border-border bg-card sm:grid-cols-2"
             >
               <div className="relative h-48 w-full overflow-hidden sm:h-full">
                 <Image
@@ -79,7 +79,7 @@ export default function StorePage() {
             title="Enquire About Products"
             description="Tell us what you need and we will help you source and ship it in time for your ceremony."
           />
-          <div className="mt-10 rounded-2xl border border-border bg-card p-6 sm:p-8">
+          <div className="mt-10 rounded-sm border border-border bg-card p-6 sm:p-8">
             <EnquiryForm />
           </div>
         </div>
